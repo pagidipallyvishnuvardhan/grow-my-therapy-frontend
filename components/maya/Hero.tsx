@@ -43,7 +43,7 @@ export function Hero() {
             <div className="pt-6 border-t border-[#243e36]/15 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm text-[#243e36]/80 font-medium">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#b86847] shrink-0" />
-                <span>CBT &amp; EMDR Certified Care</span>
+                <span>Evidence-Based CBT &amp; EMDR</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#b86847] shrink-0" />
