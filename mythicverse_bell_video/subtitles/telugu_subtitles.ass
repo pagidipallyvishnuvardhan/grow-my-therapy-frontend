@@ -1,0 +1,66 @@
+﻿[Script Info]
+Title: MYTHICVERSE - గుడిలోకి వెళ్లగానే గంట ఎందుకు కొడతారు?
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TeluguDialogue,Nirmala UI,56,&H00FFFFFF,&H000000FF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,2.5,2,70,70,320,1
+Style: OnScreenTitle,Nirmala UI,54,&H006CE0FF,&H000000FF,&H000A0A0A,&HA0000000,-1,0,0,0,100,100,1,0,1,3.5,2.5,8,80,80,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.20,0:00:11.80,OnScreenTitle,,0,0,0,,గంట ఎందుకు కొడతారు?
+Dialogue: 0,0:00:01.80,0:00:05.08,TeluguDialogue,Narrator,0,0,0,,గుడిలోకి అడుగుపెట్టగానే గంట ఎందుకు\Nకొడతారు?
+Dialogue: 0,0:00:05.08,0:00:07.67,TeluguDialogue,Narrator,0,0,0,,దేవుడికి మనం వచ్చామని చెప్పడానికా?
+Dialogue: 0,0:00:07.67,0:00:11.40,TeluguDialogue,Narrator,0,0,0,,లేక ఆ గంట శబ్దం వెనుక మనకు తెలియని\Nఒక అర్థం ఉందా?
+Dialogue: 0,0:00:12.50,0:00:18.02,TeluguDialogue,Aarav,0,0,0,,అమ్మమ్మా! మనం గుడికి\Nవెళ్లినప్పుడల్లా అందరూ ముందుగా గంట\Nకొడతారు కదా.
+Dialogue: 0,0:00:18.02,0:00:19.00,TeluguDialogue,Aarav,0,0,0,,అసలు ఎందుకు?
+Dialogue: 0,0:00:19.40,0:00:21.90,TeluguDialogue,Grandma,0,0,0,,చాలా మంచి ప్రశ్న అడిగావు నాన్నా!
+Dialogue: 0,0:00:21.90,0:00:26.50,TeluguDialogue,Grandma,0,0,0,,ఆ చిన్న గంట వెనుక మన సంప్రదాయంలో\Nఒక ప్రత్యేకమైన అర్థం ఉంది.
+Dialogue: 1,0:00:27.20,0:00:46.80,OnScreenTitle,,0,0,0,,ఘంట – శుభారంభానికి సంకేతం
+Dialogue: 0,0:00:27.60,0:00:31.40,TeluguDialogue,Grandma,0,0,0,,మన హిందూ సంప్రదాయంలో గంటను ఘంట\Nఅంటారు.
+Dialogue: 0,0:00:31.40,0:00:36.80,TeluguDialogue,Grandma,0,0,0,,పూజ ప్రారంభించే ముందు గంట మోగించడం\Nఒక పవిత్రమైన ఆచారం.
+Dialogue: 0,0:00:37.20,0:00:40.58,TeluguDialogue,Grandma,0,0,0,,ఆ శబ్దం దేవతలను ఆహ్వానించడానికి,
+Dialogue: 0,0:00:40.58,0:00:46.40,TeluguDialogue,Grandma,0,0,0,,మనసును దైవచింతన వైపు మళ్లించడానికి\Nసంకేతంగా భావిస్తారు.
+Dialogue: 1,0:00:47.20,0:01:04.80,OnScreenTitle,,0,0,0,,సంప్రదాయ శ్లోకం – ఘంటారవం
+Dialogue: 0,0:00:47.40,0:00:51.40,TeluguDialogue,Grandma,0,0,0,,పూజలో గంట మోగించేటప్పుడు ఒక\Nసంప్రదాయ శ్లోకం కూడా చెబుతారు.
+Dialogue: 0,0:00:51.80,0:00:53.45,TeluguDialogue,Narrator,0,0,0,,ఆగమార్థం తు దేవానాం...
+Dialogue: 0,0:00:53.45,0:00:55.25,TeluguDialogue,Narrator,0,0,0,,గమనార్థం తు రాక్షసామ్...
+Dialogue: 0,0:00:55.25,0:00:56.90,TeluguDialogue,Narrator,0,0,0,,కుర్వే ఘంటారవం తత్ర...
+Dialogue: 0,0:00:56.90,0:00:58.40,TeluguDialogue,Narrator,0,0,0,,దేవతాహ్వానలాంఛనమ్...
+Dialogue: 0,0:00:58.80,0:01:00.52,TeluguDialogue,Grandma,0,0,0,,దీని సంప్రదాయ అర్థం ఏమిటంటే...
+Dialogue: 0,0:01:00.52,0:01:04.60,TeluguDialogue,Grandma,0,0,0,,దైవాన్ని ఆహ్వానిస్తూ, అశుభాన్ని\Nతొలగించాలని కోరుతూ గంట\Nమోగిస్తున్నామని.
+Dialogue: 0,0:01:05.40,0:01:08.13,TeluguDialogue,Meera,0,0,0,,అమ్మమ్మా! ఇది మన సంప్రదాయం అని\Nఅర్థమైంది.
+Dialogue: 0,0:01:08.13,0:01:10.80,TeluguDialogue,Meera,0,0,0,,కానీ గంట మోగినప్పుడు అసలు ఏం\Nజరుగుతుంది?
+Dialogue: 0,0:01:10.80,0:01:13.00,TeluguDialogue,Meera,0,0,0,,దానికి సైన్స్‌లో కూడా కారణం ఉందా?
+Dialogue: 0,0:01:13.40,0:01:17.60,TeluguDialogue,Grandma,0,0,0,,ఉంది అమ్మా! ఇప్పుడు ఆ గంట వెనుక\Nఉన్న శాస్త్రాన్ని కూడా చూద్దాం.
+Dialogue: 1,0:01:18.20,0:01:37.80,OnScreenTitle,,0,0,0,,VIBRATION → SOUND WAVES
+Dialogue: 0,0:01:19.00,0:01:23.76,TeluguDialogue,Narrator,0,0,0,,మనం గంటను కొట్టినప్పుడు దాని లోహపు\Nశరీరం కంపిస్తుంది.
+Dialogue: 0,0:01:23.76,0:01:27.80,TeluguDialogue,Narrator,0,0,0,,ఆ కంపనాల వల్ల గాలిలో ధ్వని తరంగాలు\Nఏర్పడతాయి.
+Dialogue: 0,0:01:28.20,0:01:31.44,TeluguDialogue,Narrator,0,0,0,,గంట ఆకారం, పరిమాణం, ఉపయోగించిన\Nలోహం...
+Dialogue: 0,0:01:31.44,0:01:37.40,TeluguDialogue,Narrator,0,0,0,,ఇవన్నీ దాని శబ్దాన్ని, శబ్దం\Nఎంతసేపు వినిపిస్తుందో ప్రభావితం\Nచేస్తాయి.
+Dialogue: 1,0:01:38.20,0:01:52.80,OnScreenTitle,,0,0,0,,SOUND • VIBRATION • RESONANCE
+Dialogue: 0,0:01:38.80,0:01:40.83,TeluguDialogue,Narrator,0,0,0,,కొన్ని గంటలు మోగించిన తర్వాత కూడా
+Dialogue: 0,0:01:40.83,0:01:43.35,TeluguDialogue,Narrator,0,0,0,,వాటి శబ్దం కొంతసేపు వినిపిస్తూనే\Nఉంటుంది.
+Dialogue: 0,0:01:43.35,0:01:47.40,TeluguDialogue,Narrator,0,0,0,,దీన్ని శబ్దం యొక్క ప్రతిధ్వని,\Nకంపనాల ప్రభావంతో అర్థం\Nచేసుకోవచ్చు.
+Dialogue: 0,0:01:47.80,0:01:52.50,TeluguDialogue,Narrator,0,0,0,,అందుకే ఒక మంచి గంట శబ్దం మనకు\Nస్పష్టంగా, గంభీరంగా వినిపిస్తుంది.
+Dialogue: 1,0:01:53.20,0:02:09.80,OnScreenTitle,,0,0,0,,SOUND CAN DIRECT ATTENTION
+Dialogue: 0,0:01:53.80,0:01:56.64,TeluguDialogue,Grandma,0,0,0,,మనం ఒక ప్రత్యేకమైన శబ్దం\Nవిన్నప్పుడు
+Dialogue: 0,0:01:56.64,0:01:59.80,TeluguDialogue,Grandma,0,0,0,,మన దృష్టి సహజంగానే దాని వైపు\Nమళ్లుతుంది.
+Dialogue: 0,0:02:00.20,0:02:06.42,TeluguDialogue,Grandma,0,0,0,,అలాగే గంట శబ్దం మన చుట్టూ ఉన్న\Nచిన్నచిన్న శబ్దాల నుంచి దృష్టిని\Nమరల్చి,
+Dialogue: 0,0:02:06.42,0:02:09.40,TeluguDialogue,Grandma,0,0,0,,పూజపై మనసు నిలపడానికి సహాయపడవచ్చు.
+Dialogue: 0,0:02:10.50,0:02:16.50,TeluguDialogue,Aarav,0,0,0,,అయితే అమ్మమ్మా... గంట కొడితే\Nమనలోని చెడు ఆలోచనలన్నీ నిజంగానే\Nపోతాయా?
+Dialogue: 0,0:02:17.00,0:02:22.50,TeluguDialogue,Grandma,0,0,0,,గంట శబ్దం ఒక్కటే మన ఆలోచనలను\Nపూర్తిగా మార్చేస్తుందని చెప్పలేం\Nనాన్నా.
+Dialogue: 0,0:02:23.40,0:02:26.71,TeluguDialogue,Grandma,0,0,0,,మన సంప్రదాయం గంటను పవిత్రమైన\Nశుభసంకేతంగా చూస్తుంది.
+Dialogue: 0,0:02:26.71,0:02:30.35,TeluguDialogue,Grandma,0,0,0,,శాస్త్రం మాత్రం అది ఎలా కంపించి\Nశబ్దాన్ని సృష్టిస్తుందో,
+Dialogue: 0,0:02:30.35,0:02:33.60,TeluguDialogue,Grandma,0,0,0,,ఆ శబ్దం మన దృష్టిని ఎలా\Nఆకర్షించగలదో వివరిస్తుంది.
+Dialogue: 0,0:02:34.00,0:02:37.60,TeluguDialogue,Grandma,0,0,0,,రెండింటినీ వాటి వాటి కోణంలో అర్థం\Nచేసుకోవాలి.
+Dialogue: 0,0:02:38.40,0:02:39.61,TeluguDialogue,Grandma,0,0,0,,అందుకే నాన్నా...
+Dialogue: 0,0:02:39.61,0:02:42.64,TeluguDialogue,Grandma,0,0,0,,గుడిలో గంట మోగించడం కేవలం ఒక శబ్దం\Nకాదు.
+Dialogue: 0,0:02:42.64,0:02:45.60,TeluguDialogue,Grandma,0,0,0,,అది మన ప్రార్థనకు, భక్తికి ఒక\Nశుభారంభం.
+Dialogue: 1,0:02:46.20,0:02:49.80,OnScreenTitle,,0,0,0,,FOLLOW • LIKE • SUBSCRIBE\NMYTHICVERSE
+Dialogue: 0,0:02:46.40,0:02:49.80,TeluguDialogue,Narrator,0,0,0,,మీరు గుడికి వెళ్లినప్పుడు గంట\Nకొడతారా? కామెంట్ చేయండి!

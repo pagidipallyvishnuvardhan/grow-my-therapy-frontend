@@ -1,0 +1,418 @@
+{
+  "project": {
+    "channel": "MYTHICVERSE",
+    "title_en": "Why do Hindus ring bells when entering temples?",
+    "title_te": "గుడిలోకి వెళ్లగానే గంట ఎందుకు కొడతారు?",
+    "target_duration_sec": 170.0,
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "codec": "libx264",
+    "pixel_format": "yuv420p",
+    "audio_sample_rate": 48000,
+    "language": "te-IN (Andhra Telugu)",
+    "output_filename": "MYTHICVERSE_Temple_Bell_Telugu_1080x1920_24fps.mp4"
+  },
+  "characters": {
+    "grandma": {
+      "ref_image": "assets/characters/grandma_ref.png",
+      "appearance": "Silver hair bun, maroon saree with gold border, warm grandmotherly expression, gold necklace and earrings",
+      "voice": "Mature, natural Andhra Telugu female voice, calm, knowledgeable, expressive"
+    },
+    "aarav": {
+      "ref_image": "assets/characters/aarav_ref.png",
+      "appearance": "9-year-old Telugu boy, mustard-yellow shirt/outfit and navy trousers, expressive curious face",
+      "voice": "Curious young Telugu boy voice, direct and intelligent"
+    },
+    "meera": {
+      "ref_image": "assets/characters/meera_ref.png",
+      "appearance": "7-year-old Telugu girl, teal outfit with pink leggings, two braids with pink ribbons",
+      "voice": "Gentle, curious young Telugu girl voice"
+    },
+    "narrator": {
+      "ref_image": null,
+      "appearance": "Off-screen narrator",
+      "voice": "Deep, mature Telugu male voice, cinematic delivery, natural Andhra pronunciation"
+    }
+  },
+  "audio_assets": {
+    "bgm": {
+      "file": "music/devotional_bgm.mp3",
+      "description": "Gentle devotional Indian instrumental music (flute/veena/tanpura), kept low under speech with automatic ducking"
+    },
+    "sfx": {
+      "temple_bell_main": {
+        "file": "sfx/temple_bell_main.wav",
+        "description": "Real large brass temple bell strike with natural long reverberation"
+      },
+      "puja_handbell": {
+        "file": "sfx/puja_handbell.wav",
+        "description": "Gentle small brass puja handbell ringing"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "slug": "scene_01_opening_hook",
+      "title": "POWERFUL OPENING HOOK",
+      "start": "00:00",
+      "end": "00:12",
+      "start_sec": 0.0,
+      "end_sec": 12.0,
+      "duration_sec": 12.0,
+      "setting": "Ancient South Indian stone temple entrance & sanctum interior",
+      "visual": "Close-up of a large traditional brass bell hanging at the entrance of an ancient South Indian temple. A devotee rings it. Show the bell vibrating in slow motion with warm golden oil-lamp lighting. Cut to a dramatic view of the temple interior.",
+      "sfx_cues": [
+        { "sfx": "temple_bell_main", "offset_sec": 1.2, "volume": 0.85 }
+      ],
+      "on_screen_text": "గంట ఎందుకు కొడతారు?",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "audio_file": "voiceovers/s01_01_narrator.wav",
+          "start_offset_sec": 1.8,
+          "end_offset_sec": 11.4,
+          "text": "గుడిలోకి అడుగుపెట్టగానే గంట ఎందుకు కొడతారు? దేవుడికి మనం వచ్చామని చెప్పడానికా? లేక ఆ గంట శబ్దం వెనుక మనకు తెలియని ఒక అర్థం ఉందా?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "scene_02_grandma_intro",
+      "title": "GRANDMA INTRODUCTION",
+      "start": "00:12",
+      "end": "00:27",
+      "start_sec": 12.0,
+      "end_sec": 27.0,
+      "duration_sec": 15.0,
+      "setting": "MYTHICVERSE family storytelling room",
+      "visual": "Grandma sits on the wooden sofa in the familiar MYTHICVERSE storytelling room with warm golden lamp lighting. Aarav and Meera sit beside her looking attentive and curious.",
+      "sfx_cues": [],
+      "on_screen_text": "",
+      "dialogue": [
+        {
+          "speaker": "aarav",
+          "audio_file": "voiceovers/s02_01_aarav.wav",
+          "start_offset_sec": 0.5,
+          "end_offset_sec": 7.0,
+          "text": "అమ్మమ్మా! మనం గుడికి వెళ్లినప్పుడల్లా అందరూ ముందుగా గంట కొడతారు కదా. అసలు ఎందుకు?"
+        },
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s02_02_grandma.wav",
+          "start_offset_sec": 7.4,
+          "end_offset_sec": 14.5,
+          "text": "చాలా మంచి ప్రశ్న అడిగావు నాన్నా! ఆ చిన్న గంట వెనుక మన సంప్రదాయంలో ఒక ప్రత్యేకమైన అర్థం ఉంది."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "scene_03_traditional_belief",
+      "title": "THE TRADITIONAL BELIEF",
+      "start": "00:27",
+      "end": "00:47",
+      "start_sec": 27.0,
+      "end_sec": 47.0,
+      "duration_sec": 20.0,
+      "setting": "Ancient South Indian temple courtyard and garbhagriha entrance",
+      "visual": "Devotees entering an ancient South Indian temple. They ring the large brass bell before proceeding towards the deity. Cut to a priest beginning the puja with a small brass handbell.",
+      "sfx_cues": [
+        { "sfx": "temple_bell_main", "offset_sec": 1.0, "volume": 0.35 },
+        { "sfx": "puja_handbell", "offset_sec": 11.0, "volume": 0.35 }
+      ],
+      "on_screen_text": "ఘంట – శుభారంభానికి సంకేతం",
+      "dialogue": [
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s03_01_grandma.wav",
+          "start_offset_sec": 0.6,
+          "end_offset_sec": 9.8,
+          "text": "మన హిందూ సంప్రదాయంలో గంటను ఘంట అంటారు. పూజ ప్రారంభించే ముందు గంట మోగించడం ఒక పవిత్రమైన ఆచారం."
+        },
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s03_02_grandma.wav",
+          "start_offset_sec": 10.2,
+          "end_offset_sec": 19.4,
+          "text": "ఆ శబ్దం దేవతలను ఆహ్వానించడానికి, మనసును దైవచింతన వైపు మళ్లించడానికి సంకేతంగా భావిస్తారు."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "scene_04_sanskrit_verse",
+      "title": "THE SANSKRIT VERSE",
+      "start": "00:47",
+      "end": "01:05",
+      "start_sec": 47.0,
+      "end_sec": 65.0,
+      "duration_sec": 18.0,
+      "setting": "Temple sanctum with glowing brass oil lamps",
+      "visual": "A priest gently rings a small brass handbell during puja, with a glowing oil lamp in the background. Elegant Sanskrit verse presentation.",
+      "sfx_cues": [
+        { "sfx": "puja_handbell", "offset_sec": 4.5, "volume": 0.3 }
+      ],
+      "on_screen_text": "సంప్రదాయ శ్లోకం – ఘంటారవం",
+      "dialogue": [
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s04_01_grandma.wav",
+          "start_offset_sec": 0.4,
+          "end_offset_sec": 4.4,
+          "text": "పూజలో గంట మోగించేటప్పుడు ఒక సంప్రదాయ శ్లోకం కూడా చెబుతారు."
+        },
+        {
+          "speaker": "narrator",
+          "audio_file": "voiceovers/s04_02_narrator.wav",
+          "start_offset_sec": 4.8,
+          "end_offset_sec": 11.4,
+          "text": "ఆగమార్థం తు దేవానాం... గమనార్థం తు రాక్షసామ్... కుర్వే ఘంటారవం తత్ర... దేవతాహ్వానలాంఛనమ్..."
+        },
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s04_03_grandma.wav",
+          "start_offset_sec": 11.8,
+          "end_offset_sec": 17.6,
+          "text": "దీని సంప్రదాయ అర్థం ఏమిటంటే... దైవాన్ని ఆహ్వానిస్తూ, అశుభాన్ని తొలగించాలని కోరుతూ గంట మోగిస్తున్నామని."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "scene_05_meera_science_q",
+      "title": "MEERA ASKS ABOUT SCIENCE",
+      "start": "01:05",
+      "end": "01:18",
+      "start_sec": 65.0,
+      "end_sec": 78.0,
+      "duration_sec": 13.0,
+      "setting": "MYTHICVERSE family storytelling room",
+      "visual": "Return to Grandma, Aarav, and Meera on the wooden sofa in the storytelling room. Meera leans forward curiously as she asks about the science behind the bell; Grandma smiles warmly.",
+      "sfx_cues": [],
+      "on_screen_text": "",
+      "dialogue": [
+        {
+          "speaker": "meera",
+          "audio_file": "voiceovers/s05_01_meera.wav",
+          "start_offset_sec": 0.4,
+          "end_offset_sec": 8.0,
+          "text": "అమ్మమ్మా! ఇది మన సంప్రదాయం అని అర్థమైంది. కానీ గంట మోగినప్పుడు అసలు ఏం జరుగుతుంది? దానికి సైన్స్‌లో కూడా కారణం ఉందా?"
+        },
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s05_02_grandma.wav",
+          "start_offset_sec": 8.4,
+          "end_offset_sec": 12.6,
+          "text": "ఉంది అమ్మా! ఇప్పుడు ఆ గంట వెనుక ఉన్న శాస్త్రాన్ని కూడా చూద్దాం."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "scene_06_sound_waves",
+      "title": "HOW A BELL PRODUCES SOUND",
+      "start": "01:18",
+      "end": "01:38",
+      "start_sec": 78.0,
+      "end_sec": 98.0,
+      "duration_sec": 20.0,
+      "setting": "Cinematic 3D acoustic visualization of brass bell",
+      "visual": "Scientific 3D animation of a brass bell being struck. Show the metal body vibrating realistically, followed by concentric glowing sound-wave rings spreading through the air.",
+      "sfx_cues": [
+        { "sfx": "temple_bell_main", "offset_sec": 0.8, "volume": 0.45 }
+      ],
+      "on_screen_text": "VIBRATION → SOUND WAVES",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "audio_file": "voiceovers/s06_01_narrator.wav",
+          "start_offset_sec": 1.0,
+          "end_offset_sec": 9.8,
+          "text": "మనం గంటను కొట్టినప్పుడు దాని లోహపు శరీరం కంపిస్తుంది. ఆ కంపనాల వల్ల గాలిలో ధ్వని తరంగాలు ఏర్పడతాయి."
+        },
+        {
+          "speaker": "narrator",
+          "audio_file": "voiceovers/s06_02_narrator.wav",
+          "start_offset_sec": 10.2,
+          "end_offset_sec": 19.4,
+          "text": "గంట ఆకారం, పరిమాణం, ఉపయోగించిన లోహం... ఇవన్నీ దాని శబ్దాన్ని, శబ్దం ఎంతసేపు వినిపిస్తుందో ప్రభావితం చేస్తాయి."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "scene_07_resonance_echo",
+      "title": "RESONANCE AND ECHO",
+      "start": "01:38",
+      "end": "01:53",
+      "start_sec": 98.0,
+      "end_sec": 113.0,
+      "duration_sec": 15.0,
+      "setting": "Brass bell close-up transitioning to large stone temple mandapam",
+      "visual": "Close-up of the brass bell vibrating in slow motion, transitioning into a large carved stone temple hall where subtle acoustic waves travel and reflect off the stone pillars and walls.",
+      "sfx_cues": [
+        { "sfx": "temple_bell_main", "offset_sec": 0.6, "volume": 0.4 }
+      ],
+      "on_screen_text": "SOUND • VIBRATION • RESONANCE",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "audio_file": "voiceovers/s07_01_narrator.wav",
+          "start_offset_sec": 0.8,
+          "end_offset_sec": 9.4,
+          "text": "కొన్ని గంటలు మోగించిన తర్వాత కూడా వాటి శబ్దం కొంతసేపు వినిపిస్తూనే ఉంటుంది. దీన్ని శబ్దం యొక్క ప్రతిధ్వని, కంపనాల ప్రభావంతో అర్థం చేసుకోవచ్చు."
+        },
+        {
+          "speaker": "narrator",
+          "audio_file": "voiceovers/s07_02_narrator.wav",
+          "start_offset_sec": 9.8,
+          "end_offset_sec": 14.5,
+          "text": "అందుకే ఒక మంచి గంట శబ్దం మనకు స్పష్టంగా, గంభీరంగా వినిపిస్తుంది."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "scene_08_attention",
+      "title": "HOW SOUND AFFECTS OUR ATTENTION",
+      "start": "01:53",
+      "end": "02:10",
+      "start_sec": 113.0,
+      "end_sec": 130.0,
+      "duration_sec": 17.0,
+      "setting": "Temple entrance amidst ambient background activity",
+      "visual": "A devotee enters a temple surrounded by ordinary ambient activity. The bell rings; the devotee pauses, turns attention toward the warmly lit sanctum, and folds hands in prayer.",
+      "sfx_cues": [
+        { "sfx": "temple_bell_main", "offset_sec": 1.5, "volume": 0.4 }
+      ],
+      "on_screen_text": "SOUND CAN DIRECT ATTENTION",
+      "dialogue": [
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s08_01_grandma.wav",
+          "start_offset_sec": 0.8,
+          "end_offset_sec": 6.8,
+          "text": "మనం ఒక ప్రత్యేకమైన శబ్దం విన్నప్పుడు మన దృష్టి సహజంగానే దాని వైపు మళ్లుతుంది."
+        },
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s08_02_grandma.wav",
+          "start_offset_sec": 7.2,
+          "end_offset_sec": 16.4,
+          "text": "అలాగే గంట శబ్దం మన చుట్టూ ఉన్న చిన్నచిన్న శబ్దాల నుంచి దృష్టిని మరల్చి, పూజపై మనసు నిలపడానికి సహాయపడవచ్చు."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "scene_09_aarav_thought_q",
+      "title": "AARAV ASKS THE IMPORTANT QUESTION",
+      "start": "02:10",
+      "end": "02:23",
+      "start_sec": 130.0,
+      "end_sec": 143.0,
+      "duration_sec": 13.0,
+      "setting": "MYTHICVERSE family storytelling room",
+      "visual": "Return to the storytelling room. Aarav looks thoughtfully at Grandma and asks an earnest question. Grandma responds gently and honestly.",
+      "sfx_cues": [],
+      "on_screen_text": "",
+      "dialogue": [
+        {
+          "speaker": "aarav",
+          "audio_file": "voiceovers/s09_01_aarav.wav",
+          "start_offset_sec": 0.5,
+          "end_offset_sec": 6.5,
+          "text": "అయితే అమ్మమ్మా... గంట కొడితే మనలోని చెడు ఆలోచనలన్నీ నిజంగానే పోతాయా?"
+        },
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s09_02_grandma.wav",
+          "start_offset_sec": 7.0,
+          "end_offset_sec": 12.5,
+          "text": "గంట శబ్దం ఒక్కటే మన ఆలోచనలను పూర్తిగా మార్చేస్తుందని చెప్పలేం నాన్నా."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "scene_10_tradition_vs_science",
+      "title": "TRADITION VS SCIENCE",
+      "start": "02:23",
+      "end": "02:38",
+      "start_sec": 143.0,
+      "end_sec": 158.0,
+      "duration_sec": 15.0,
+      "setting": "Visual transition / split screen: Tradition vs Science",
+      "visual": "9:16 vertical split-screen (top/bottom or clean vertical divider): One half shows a devotee ringing a temple bell during prayer in warm golden light; the other half shows a 3D scientific animation of sound waves and a person calmly focusing attention.",
+      "sfx_cues": [],
+      "on_screen_text": "",
+      "dialogue": [
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s10_01_grandma.wav",
+          "start_offset_sec": 0.4,
+          "end_offset_sec": 10.6,
+          "text": "మన సంప్రదాయం గంటను పవిత్రమైన శుభసంకేతంగా చూస్తుంది. శాస్త్రం మాత్రం అది ఎలా కంపించి శబ్దాన్ని సృష్టిస్తుందో, ఆ శబ్దం మన దృష్టిని ఎలా ఆకర్షించగలదో వివరిస్తుంది."
+        },
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s10_02_grandma.wav",
+          "start_offset_sec": 11.0,
+          "end_offset_sec": 14.6,
+          "text": "రెండింటినీ వాటి వాటి కోణంలో అర్థం చేసుకోవాలి."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "scene_11_grandma_conclusion",
+      "title": "GRANDMA'S CONCLUSION",
+      "start": "02:38",
+      "end": "02:46",
+      "start_sec": 158.0,
+      "end_sec": 166.0,
+      "duration_sec": 8.0,
+      "setting": "MYTHICVERSE family storytelling room",
+      "visual": "Grandma smiles warmly on the sofa. Meera and Aarav listen attentively in warm golden oil-lamp lighting.",
+      "sfx_cues": [],
+      "on_screen_text": "",
+      "dialogue": [
+        {
+          "speaker": "grandma",
+          "audio_file": "voiceovers/s11_01_grandma.wav",
+          "start_offset_sec": 0.4,
+          "end_offset_sec": 7.6,
+          "text": "అందుకే నాన్నా... గుడిలో గంట మోగించడం కేవలం ఒక శబ్దం కాదు. అది మన ప్రార్థనకు, భక్తికి ఒక శుభారంభం."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "scene_12_viewer_engagement",
+      "title": "VIEWER ENGAGEMENT",
+      "start": "02:46",
+      "end": "02:50",
+      "start_sec": 166.0,
+      "end_sec": 170.0,
+      "duration_sec": 4.0,
+      "setting": "MYTHICVERSE branding with temple bell background",
+      "visual": "Show the MYTHICVERSE logo with a gleaming brass temple bell in warm golden lighting in the background.",
+      "sfx_cues": [
+        { "sfx": "temple_bell_main", "offset_sec": 0.2, "volume": 0.3 }
+      ],
+      "on_screen_text": "FOLLOW • LIKE • SUBSCRIBE\nMYTHICVERSE",
+      "dialogue": [
+        {
+          "speaker": "narrator",
+          "audio_file": "voiceovers/s12_01_narrator.wav",
+          "start_offset_sec": 0.4,
+          "end_offset_sec": 3.8,
+          "text": "మీరు గుడికి వెళ్లినప్పుడు గంట కొడతారా? కామెంట్ చేయండి!"
+        }
+      ]
+    }
+  ]
+}
